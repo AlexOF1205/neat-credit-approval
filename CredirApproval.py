@@ -50,7 +50,7 @@ config = neat.Config(
     neat.DefaultReproduction,
     neat.DefaultSpeciesSet,
     neat.DefaultStagnation,
-    'C:/Users/adof1/Desktop/Ux/Quinto semestre/Redes Neuronales/Neat/config.txt'
+    'config.txt'
 )
 
 p = neat.Population(config)
